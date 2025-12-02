@@ -1,0 +1,146 @@
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slide Show</title>
+
+    <!-- styles -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+
+<header id="site-header">
+  <div class="container">
+    <h1>Shopping cart <span></h1>
+  </div>
+</header>
+
+<div class="container">
+
+  <section id="cart"> 
+    <article class="product">
+      <header>
+        <a class="remove">
+          <img src="./img/1.jpg" alt="">
+
+          <h3>shirt</h3>
+        </a>
+      </header>
+
+      <div class="content">
+
+        <h1>릴렉스드 옥스퍼드 셔츠(스카이 블루 스트라이프)</h1>
+
+        기본에 충실한 디자인으로 시즌에 무관하게 착용가능한 옥스퍼드 셔츠입니다!
+
+        <div title="You have selected this product to be shipped in the color yellow." style="top: 0" class="color yellow"></div>
+        <div style="top: 43px" class="type small">L</div>
+      </div>
+
+      <footer class="content">
+        <span class="qt-minus">-</span>
+        <span class="qt">1</span>
+        <span class="qt-plus">+</span>
+
+        <h2 class="full-price">
+          22,800원
+        </h2>
+
+        <h2 class="price">
+          <del>29,000</del>원 -> 22,800원
+        </h2>
+      </footer>
+    </article>
+
+    <article class="product">
+      <header>
+        <a class="remove">
+          <img src="./img/2.jpg" alt="">
+
+          <h3>hoodie</h3>
+        </a>
+      </header>
+
+      <div class="content">
+
+        <h1>하우스 로고 보아 후드 집업 크림</h1>
+
+        플리스 소재로 제작된 후드 집업입니다. 밀도감있는 해비 플리스로 제작되어서 늘어짐이 적습니다
+
+        <div title="You have selected this product to be shipped in the color red." style="top: 0" class="color red"></div>
+        <div title="You have selected this product to be shipped sized Small."  style="top: 43px" class="type small">XL</div>
+      </div>
+
+      <footer class="content">
+        
+        <span class="qt-minus">-</span>
+        <span class="qt">1</span>
+        <span class="qt-plus">+</span>
+
+        <h2 class="full-price">
+          115,000원
+        </h2>
+
+        <h2 class="price">
+          <del>120,000</del>원 -> 115,000원
+        </h2>
+      </footer>
+    </article>
+
+    <article class="product">
+      <header>
+        <a class="remove">
+          <img src="./img/3.jpg" alt="">
+
+          <h3>pants</h3>
+        </a>
+      </header>
+
+      <div class="content">
+
+        <h1>남성 기본형 내의 하의</h1>
+
+        원사 내부에 공기층을 가지고 있는 에어로월, 중공사를 사용하여 보은성과 경량성을 높인 기능성 겨울 내의
+
+        <div title="You have selected this product to be shipped in the color blue." style="top: 0" class="color blue"></div>
+        <div style="top: 43px" class="type small">L</div>
+      </div>
+
+      <footer class="content">
+        
+        <span class="qt-minus">-</span>
+        <span class="qt">2</span>
+        <span class="qt-plus">+</span>
+
+        <h2 class="full-price">
+          69,600원
+        </h2>
+
+        <h2 class="price">
+          <del>58,000</del>원 -> 34,800원
+        </h2>
+      </footer>
+    </article>
+
+  </section>
+
+</div>
+
+<footer id="site-footer">
+  <div class="container clearfix">
+
+    <div class="left">
+      <h2 class="subtotal">합계: <span>207,400</span>원</h2>
+      <h3 class="tax">부가세(10%): <span>20,740</span>원</h3>
+      <h3 class="shipping">택배비: <span>3,000</span>원</h3>
+    </div>
+
+    <div class="right">
+      <h1 class="total">총합: <span>231,140</span>원</h1>
+      <a class="btn">Checkout</a>
+    </div>
+
+  </div>
+</footer>
+
+<script src="./js/main.js"></script>
